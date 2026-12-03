@@ -4,9 +4,6 @@
         <img src="assets/icon.svg" title="vencord-mcp" alt="vencord-mcp logo" width="120" />
         <h1>vencord-mcp</h1>
     </p>
-    <p>
-        Let your agents read your Discord.
-    </p>
 </div>
 
 A Vencord plugin that serves your account over MCP to Claude Code, Codex and opencode. An agent can't read anything until you click Allow in Discord.
